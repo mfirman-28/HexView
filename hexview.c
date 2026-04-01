@@ -83,8 +83,6 @@ void visualizarhex(FILE* fichIn, FILE* fichOut, int modo){
         while((bytesrestantes = fread(buffer, 1, 16, fichIn)) > 0){
 
             for(int i = 0; i < bytesrestantes; i++){
-                //printf("%02X -> ", buffer[i]);
-                //binario(buffer[i]);
                 printf("%02X   ", buffer[i]);
             }
 
@@ -104,9 +102,7 @@ void visualizarhex(FILE* fichIn, FILE* fichOut, int modo){
             fprintf(fichOut, "\n\n");
 
             lineas++;
-            if(lineas % 16 == 0) fprintf(fichOut, "\n\n");
-
-            //printf("Imprimiendo\n");       
+            if(lineas % 16 == 0) fprintf(fichOut, "\n\n");       
 
         }
     }
